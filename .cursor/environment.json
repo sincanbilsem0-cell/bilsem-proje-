@@ -1,0 +1,20 @@
+{
+  "name": "bilsem-proje",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm run dev:server",
+      "description": "Express API — http://localhost:3001 (endpoints under /api)"
+    },
+    {
+      "name": "client",
+      "command": "npm run dev:client",
+      "description": "Vite + React dev server — http://localhost:5173 (proxies /api to the server)"
+    }
+  ],
+  "ports": [
+    { "name": "client", "port": 5173 },
+    { "name": "api", "port": 3001 }
+  ]
+}
